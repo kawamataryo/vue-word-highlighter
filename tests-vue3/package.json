@@ -9,12 +9,12 @@
   "devDependencies": {
     "@types/node": "18.19.130",
     "@vitejs/plugin-vue": "6.1.2",
-    "@vue/compiler-sfc": "3.5.47",
+    "@vue/compiler-sfc": "3.5.48",
     "@vue/test-utils": "2.6.0",
     "jsdom": "31.3.0",
     "typescript": "7.1.2",
     "vitest": "5.1.2",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-demi": "0.14.10"
   }
 }
