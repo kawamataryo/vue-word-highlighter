@@ -15,7 +15,7 @@
     "@vitejs/plugin-vue": "6.1.2",
     "@vue/compiler-sfc": "3.5.48",
     "bulma": "1.0.4",
-    "sass": "2.2.0",
+    "sass": "2.3.0",
     "typescript": "7.1.2",
     "vite": "8.4.5"
   }
